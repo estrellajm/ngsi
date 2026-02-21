@@ -2,8 +2,16 @@
     "name": "@ngsi/store",
     "version": "0.1.0",
     "description": "Angular-native signal-first state management. Actions + decorators from NgRx/NGXS, zero RxJS in components.",
-    "author": "crush-sec",
+    "author": "estrellajm",
     "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/estrellajm/ngsi.git"
+    },
+    "homepage": "https://github.com/estrellajm/ngsi#readme",
+    "bugs": {
+        "url": "https://github.com/estrellajm/ngsi/issues"
+    },
     "keywords": [
         "angular",
         "state-management",
