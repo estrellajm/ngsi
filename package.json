@@ -1,0 +1,58 @@
+{
+    "name": "@ngsi/store",
+    "version": "0.1.0",
+    "description": "Angular-native signal-first state management. Actions + decorators from NgRx/NGXS, zero RxJS in components.",
+    "author": "crush-sec",
+    "license": "MIT",
+    "keywords": [
+        "angular",
+        "state-management",
+        "signals",
+        "rxjs",
+        "ngxs",
+        "ngrx"
+    ],
+    "type": "module",
+    "main": "./dist/index.js",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "import": "./dist/index.js",
+            "types": "./dist/index.d.ts"
+        },
+        "./testing": {
+            "import": "./dist/testing/index.js",
+            "types": "./dist/testing/index.d.ts"
+        }
+    },
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "tsc -p tsconfig.build.json",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "test:coverage": "vitest run --coverage",
+        "lint": "eslint src --ext .ts",
+        "prepublishOnly": "npm run build && npm run test"
+    },
+    "peerDependencies": {
+        "@angular/core": ">=17.0.0",
+        "rxjs": ">=7.0.0"
+    },
+    "devDependencies": {
+        "@angular/compiler": "^19.0.0",
+        "@angular/core": "^19.0.0",
+        "@angular/platform-browser": "^19.0.0",
+        "@angular/platform-browser-dynamic": "^19.0.0",
+        "@types/jsdom": "^27.0.0",
+        "@types/node": "^22.0.0",
+        "@vitest/coverage-v8": "^3.0.0",
+        "jsdom": "^28.1.0",
+        "rxjs": "^7.8.0",
+        "typescript": "^5.5.0",
+        "vitest": "^3.0.0",
+        "zone.js": "^0.15.0"
+    }
+}
