@@ -1,54 +1,9 @@
 {
-    "name": "@ngsi/store",
-    "version": "0.1.0",
-    "description": "Angular-native signal-first state management. Actions + decorators from NgRx/NGXS, zero RxJS in components.",
     "author": "estrellajm",
-    "license": "MIT",
-    "repository": {
-        "type": "git",
-        "url": "https://github.com/estrellajm/ngsi.git"
-    },
-    "homepage": "https://github.com/estrellajm/ngsi#readme",
     "bugs": {
         "url": "https://github.com/estrellajm/ngsi/issues"
     },
-    "keywords": [
-        "angular",
-        "state-management",
-        "signals",
-        "rxjs",
-        "ngxs",
-        "ngrx"
-    ],
-    "type": "module",
-    "main": "./dist/index.js",
-    "module": "./dist/index.js",
-    "types": "./dist/index.d.ts",
-    "exports": {
-        ".": {
-            "import": "./dist/index.js",
-            "types": "./dist/index.d.ts"
-        },
-        "./testing": {
-            "import": "./dist/testing/index.js",
-            "types": "./dist/testing/index.d.ts"
-        }
-    },
-    "files": [
-        "dist"
-    ],
-    "scripts": {
-        "build": "tsc -p tsconfig.build.json",
-        "test": "vitest run",
-        "test:watch": "vitest",
-        "test:coverage": "vitest run --coverage",
-        "lint": "eslint src --ext .ts",
-        "prepublishOnly": "npm run build && npm run test"
-    },
-    "peerDependencies": {
-        "@angular/core": ">=17.0.0",
-        "rxjs": ">=7.0.0"
-    },
+    "description": "Angular-native signal-first state management. Actions + decorators from NgRx/NGXS, zero RxJS in components.",
     "devDependencies": {
         "@angular/compiler": "^19.0.0",
         "@angular/core": "^19.0.0",
@@ -62,5 +17,46 @@
         "typescript": "^5.5.0",
         "vitest": "^3.0.0",
         "zone.js": "^0.15.0"
-    }
+    },
+    "exports": {
+        ".": {
+            "import": "./dist/index.js",
+            "types": "./dist/index.d.ts"
+        }
+    },
+    "files": [
+        "dist"
+    ],
+    "homepage": "https://github.com/estrellajm/ngsi#readme",
+    "keywords": [
+        "angular",
+        "state-management",
+        "signals",
+        "rxjs",
+        "ngxs",
+        "ngrx"
+    ],
+    "license": "MIT",
+    "main": "./dist/index.js",
+    "module": "./dist/index.js",
+    "name": "@ngsi/store",
+    "peerDependencies": {
+        "@angular/core": ">=17.0.0",
+        "rxjs": ">=7.0.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/estrellajm/ngsi.git"
+    },
+    "scripts": {
+        "build": "tsc -p tsconfig.build.json",
+        "lint": "eslint src --ext .ts",
+        "prepublishOnly": "npm run build && npm run test",
+        "test": "vitest run",
+        "test:coverage": "vitest run --coverage",
+        "test:watch": "vitest"
+    },
+    "type": "module",
+    "types": "./dist/index.d.ts",
+    "version": "0.1.0"
 }
